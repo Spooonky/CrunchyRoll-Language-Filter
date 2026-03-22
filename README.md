@@ -1,6 +1,18 @@
+<div align="center">
+
+<img src="https://img.shields.io/badge/Crunchyroll-F47521?style=for-the-badge&logo=crunchyroll&logoColor=white" alt="Crunchyroll" height="40"/>
+
 # Crunchyroll Language Filter
 
-> **[Deutsch](#deutsch)** | **[English](#english)**
+**Filter anime by audio language — see only the dubs you want.**
+
+[![License](https://img.shields.io/github/license/Spooonky/CrunchyRoll-Language-Filter?style=flat-square)](LICENSE)
+[![Tampermonkey](https://img.shields.io/badge/Tampermonkey-compatible-green?style=flat-square&logo=tampermonkey)](https://www.tampermonkey.net/)
+[![Install](https://img.shields.io/badge/Install-Userscript-blue?style=flat-square)](https://github.com/Spooonky/CrunchyRoll-Language-Filter/raw/main/crunchyroll-language-filter.user.js)
+
+**[Deutsch](#deutsch)** | **[English](#english)**
+
+</div>
 
 ---
 
